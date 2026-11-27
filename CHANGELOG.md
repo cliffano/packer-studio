@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Fixed
+- Fix missing zstd package required by some Ansible roles
+
 ## 4.1.0 - 2026-11-27
 ### Added
 - Add clean-image and clean-runner steps

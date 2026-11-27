@@ -4,6 +4,13 @@
 
   tasks:
 
+    # Base image clears /var/lib/apt/lists, so the apt cache must be refreshed
+    # before any role (e.g. andrewrothstein.unarchivedeps) installs OS packages
+    - name: Update apt cache
+      ansible.builtin.apt:
+        update_cache: true
+        force_apt_get: true
+
     - name: Create local bin directory
       ansible.builtin.file:
         path: /root/.local/bin

@@ -26,7 +26,7 @@ locals {
 }
 
 source "docker" "studio" {
-  image    = "cliffano/base:2.0.0"
+  image    = "cliffano/base:2.2.0"
   platform = "linux/${var.arch}"
   commit   = true
   run_command = [

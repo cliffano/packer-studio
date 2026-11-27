@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Simplify CI and publish workflow condition now that Studio 4.0.0 is multi-arch
+- Upgrade source to Base 2.2.0
 
 ## 4.0.0 - 2026-10-04
 ### Added

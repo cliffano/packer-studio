@@ -1,4 +1,4 @@
-version ?= 4.1.1
+version ?= 4.1.2-pre.0
 # Target image architecture (amd64 or arm64), defaults to the host architecture
 arch ?= $(shell uname -m | sed -e 's/x86_64/amd64/' -e 's/aarch64/arm64/')
 

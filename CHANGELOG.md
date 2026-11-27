@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+- Add clean-image and clean-runner steps
+
 ### Changed
 - Simplify CI and publish workflow condition now that Studio 4.0.0 is multi-arch
 
